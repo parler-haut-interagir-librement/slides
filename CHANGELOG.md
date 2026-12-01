@@ -4,6 +4,13 @@ All notable changes to `phil/slides` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.3-alpha - 2026-12-01
+
+### Security
+
+- Requires `phil/paged-media` 0.1.2-alpha, which puts a timeout on its calls to the vault, and no longer accepts the
+  vulnerable versions of its own dependencies; earlier versions are no longer accepted.
+
 ## 0.1.2-alpha - 2026-11-25
 
 ### Changed
