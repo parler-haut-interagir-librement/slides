@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=983a201e16101a413035487e79d9094c99a75d13cea523169151e7341778ecb0 -->
+<!-- phil-dev source-sha256=05d4b197594833a5aba50e4d4eacf034b181f9c8087d6dddbe0c0af91ee73828 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,14 @@ Tous les changements notables de `phil/slides` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.5-alpha - 2026-12-11
+
+### Sécurité
+
+- Exige Symfony UX 3.9 (`symfony/ux-toolkit`, `symfony/ux-twig-component`), pour son durcissement des requêtes
+  auxquelles les composants répondent ; les versions antérieures ne sont plus acceptées.
+
+## 0.1.4-alpha - 2026-12-08
 
 ### Sécurité
 
