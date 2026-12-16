@@ -6,6 +6,25 @@ All notable changes to `phil/slides` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.6-alpha - 2026-12-16
+
+### Changed
+
+- Requires `phil/markup` 0.4 and `phil/ujo` 0.2, the minor versions published on 2026-12-15, and no earlier ones.
+
+### Security
+
+- Requires `symfony/http-foundation`, `symfony/http-kernel` and `symfony/routing` 8.2.2: the security releases of
+  Symfony of 2026-12-16 fix the advisories on the earlier versions, which are no longer accepted. The advisories fixed:
+  `symfony/http-foundation` `CVE-2026-149603` (high), `CVE-2026-149628` (high), `CVE-2026-151726` (high),
+  `CVE-2026-149601`, `CVE-2026-149602`, `CVE-2026-149622`, `CVE-2026-151222` and `CVE-2026-150267`;
+  `symfony/http-kernel` `CVE-2026-149617` (high), `CVE-2026-149618`, `CVE-2026-149623`, `CVE-2026-149630`,
+  `CVE-2026-149636`, `CVE-2026-149646`, `CVE-2026-150097` and `CVE-2026-151743`; `symfony/routing` `CVE-2026-149619`,
+  `CVE-2026-149620` and `CVE-2026-149621`.
+- Requires `phil/markup` 0.4.1-alpha, its latest security release; earlier versions are no longer accepted.
+- Requires `phil/paged-media` 0.2.0-alpha, its latest security release; earlier versions are no longer accepted.
+- Requires `phil/ujo-bundle` 0.1.3-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.5-alpha - 2026-12-11
 
 ### Security
